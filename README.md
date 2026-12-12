@@ -52,6 +52,8 @@ Models like **MiniMax H3 Image** generate natively far above 2048 x 2048, but th
 - **Size line** under the sliders - width x height, megapixels, ratio and the current maximum
 - Your **Aspect Ratio+ preset list** is used the first time
 
+Full version history: [Changelog](https://github.com/eduardoabreu81/sd-resolution-plus-neo/wiki/Changelog) on the wiki.
+
 ---
 
 ## 🎯 Features
