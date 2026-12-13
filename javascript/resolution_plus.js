@@ -572,6 +572,8 @@
             fetchOptions().then(reloadAll);
             // values changed by Forge or other extensions (paste, UI Preset, swap) do not fire DOM events
             setInterval(() => Object.values(controllers).forEach((c) => c.refresh()), 500);
+            // Gradio 6 mounts img2img only when it is first opened: the tabs still missing are mounted on later updates
+            if (typeof onAfterUiUpdate === "function") onAfterUiUpdate(mountAll);
         });
     });
 
