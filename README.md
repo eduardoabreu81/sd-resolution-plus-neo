@@ -8,7 +8,7 @@
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![Gradio](https://img.shields.io/badge/Gradio-4.40.0-orange)](https://gradio.app/)
-[![Version](https://img.shields.io/badge/Version-0.1.1-brightgreen)](https://github.com/eduardoabreu81/sd-resolution-plus-neo)
+[![Version](https://img.shields.io/badge/Version-0.1.2-brightgreen)](https://github.com/eduardoabreu81/sd-resolution-plus-neo)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-green.svg)](LICENSE)
 
 > **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
@@ -38,6 +38,10 @@ Models like **MiniMax H3 Image** generate natively far above 2048 x 2048, but th
 ---
 
 ## 🆕 What's New
+
+### v0.1.2 - reForge Support
+
+- **img2img on reForge (Gradio 6)** - the aspect ratio lock, presets and size readout now show up in img2img too, not only in txt2img; Forge Neo is unchanged
 
 ### v0.1.1 - Works with Aspect Ratio Helper (Neo)
 
