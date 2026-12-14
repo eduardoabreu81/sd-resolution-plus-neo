@@ -7,11 +7,12 @@
 <div align="center">
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
-[![Gradio](https://img.shields.io/badge/Gradio-4.40.0-orange)](https://gradio.app/)
+[![reForge](https://img.shields.io/badge/reForge-Gradio_6-blue)](https://github.com/Panchovix/stable-diffusion-webui-reForge)
+[![Gradio](https://img.shields.io/badge/Gradio-4.40_%7C_6-orange)](https://gradio.app/)
 [![Version](https://img.shields.io/badge/Version-0.1.2-brightgreen)](https://github.com/eduardoabreu81/sd-resolution-plus-neo)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-green.svg)](LICENSE)
 
-> **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
+> **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo) and [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge)**
 
 </div>
 
@@ -96,10 +97,10 @@ Full version history: [Changelog](https://github.com/eduardoabreu81/sd-resolutio
 
 ## 📦 Installation
 
-1. In Forge Neo, open **Extensions > Install from URL**
+1. In Forge Neo or reForge, open **Extensions > Install from URL**
 2. Paste `https://github.com/eduardoabreu81/sd-resolution-plus-neo` and click **Install**
 3. Turn **sd-aspect-ratio-plus** off in **Extensions**, if you have it (Aspect Ratio Helper (Neo) can stay on)
-4. Restart Forge Neo
+4. Restart the WebUI
 
 ## 🛠️ How to Use
 
